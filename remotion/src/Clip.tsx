@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, Img, OffthreadVideo, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/fonts";
 
-// Padrão de edição dos clipes (aprovado pelo Tamura em 23/11/2026, no WristClub): tela cheia no rosto com câmera
+// Padrão de edição dos clipes (aprovado pelo Tamura em 23/11/2026): tela cheia no rosto com câmera
 // lenta (zooms pequenos e movimentos laterais suaves), legenda palavra por palavra abaixo do rosto, banner de abertura
 // em papel rasgado e um CTA escolhido para cada pedido (caixa de pergunta, faixa ou nenhum), mais faixa final opcional.
 
