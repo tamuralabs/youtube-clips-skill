@@ -1,6 +1,9 @@
 ---
 name: youtube-clips
 description: "Transforma vídeo longo (YouTube ou arquivo) em clipes verticais 9:16 com corte nos melhores momentos, rosto enquadrado, legenda em PT-BR e gancho. Use em cria clipes desse vídeo, cortes virais ou shorts de podcast."
+metadata:
+  owner: video
+  scope: agent
 ---
 
 # Clipes a partir de vídeo longo
